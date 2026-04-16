@@ -1,0 +1,24 @@
+<Solution>
+  <Folder Name="/Data/">
+    <File Path="ConsoleApp1/adult.csv" />
+  </Folder>
+  <Folder Name="/DataProcessing/">
+    <File Path="DataProcessor.cs" />
+  </Folder>
+  <Folder Name="/Evaluation/">
+    <File Path="ModelEvaluator.cs" />
+  </Folder>
+  <Folder Name="/Models/">
+    <File Path="AdultData.cs" />
+    <File Path="AdultPrediction.cs" />
+    <File Path="CustomMappingModels.cs" />
+    <File Path="TrainTestData.cs" />
+  </Folder>
+  <Folder Name="/Prediction/">
+    <File Path="PredictionEngine.cs" />
+  </Folder>
+  <Folder Name="/Training/">
+    <File Path="ModelTrainer.cs" />
+  </Folder>
+  <Project Path="ConsoleApp1/ConsoleApp1.csproj" />
+</Solution>
